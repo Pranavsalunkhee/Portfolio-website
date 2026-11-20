@@ -54,7 +54,7 @@ export const SERVICES: Service[] = [
     title: "SEO & Digital Optimization",
     description:
       "Data-driven SEO strategies to improve search rankings, increase organic traffic, and enhance online visibility.",
-    icon: "/assets/logos/seo.svg",
+    icon: "/assets/logos/react.svg",
     bullets: [
       "On-page, off-page & technical SEO",
       "Keyword research & competitor analysis",
