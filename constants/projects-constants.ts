@@ -22,11 +22,11 @@ export const MY_PROJECTS: Project[] = [
     accent: "from-aqua/40 to-royal/10",
     tags: [
       { id: 1, name: "React.js", path: "/assets/logos/react.svg" },
-      { id: 2, name: "Python", path: "/assets/logos/javascript.svg" },
-      { id: 3, name: "Django", path: "/assets/logos/javascript.svg" },
+      { id: 2, name: "Python", path: "/assets/logos/python.svg" },
+      { id: 3, name: "Django", path: "/assets/logos/django.svg" },
       { id: 4, name: "REST APIs", path: "/assets/logos/javascript.svg" },
       { id: 5, name: "AI Integration", path: "/assets/logos/javascript.svg" },
-      { id: 6, name: "AWS", path: "/assets/logos/javascript.svg" },
+      { id: 6, name: "AWS", path: "/assets/logos/aws.svg" },
     ],
   },
   {

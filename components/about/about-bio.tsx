@@ -3,7 +3,7 @@
 import { useRef, type FC } from "react";
 import { motion, useInView } from "motion/react";
 import { fadeInUp } from "@/animations/scroll-animations";
-import { HERO_LOCATION, HERO_NAME } from "@/constants/hero-constants";
+import { HERO_LOCATION, HERO_NAME, HERO_ROLE } from "@/constants/hero-constants";
 
 export const AboutBio: FC = () => {
   const ref = useRef<HTMLDivElement>(null);
@@ -25,18 +25,17 @@ export const AboutBio: FC = () => {
         {HERO_NAME} · {HERO_LOCATION}
       </h3>
       <p className="text-base leading-relaxed text-neutral-300 md:text-lg">
-        I&apos;m a Senior Software Engineer with{" "}
-        <span className="font-semibold text-white">1+ years</span> of experience
-        designing and shipping production-grade web and mobile products. I lead
-        with clean code, sharp problem-solving and a deep care for the user
-        experience.
+        I&apos;m a {HERO_ROLE} with{" "}
+        <span className="font-semibold text-white">2+ years</span> of experience
+        building scalable web applications and AI-powered platforms. I specialize
+        in React.js, Python, Django, and the MERN stack.
       </p>
       <p className="mt-4 leading-relaxed text-neutral-400">
-        From <span className="text-white">Front-End Developer</span> to{" "}
-        <span className="text-white">Junior Team Lead</span>, and now{" "}
-        <span className="text-white">Senior Software Engineer at Ordinet Solutions</span>,
-        I&apos;ve led teams, mentored developers, and contributed to architecture
-        decisions that kept codebases scalable and maintainable.
+        Currently working at <span className="text-white">Ordinet Solutions</span> as a{" "}
+        <span className="text-white">Full Stack Developer</span>, contributing to Vistaar AI –
+        an AI-powered manufacturing intelligence platform. I&apos;ve built
+        responsive interfaces, integrated REST APIs, and developed interactive
+        dashboards for real-time data visualization.
       </p>
 
       <div className="mt-8 flex flex-wrap gap-3">
