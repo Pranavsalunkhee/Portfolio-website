@@ -39,7 +39,7 @@ export const PageLoader: FC = () => {
         <div className="reveal-pop relative">
           <div className="absolute -inset-6 rounded-3xl bg-gradient-to-br from-royal/40 to-coral/40 blur-2xl" />
           <span className="relative inline-flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-royal to-coral text-3xl font-black text-white shadow-2xl shadow-coral/30 md:h-20 md:w-20 md:text-4xl">
-            H
+            P
           </span>
         </div>
 
